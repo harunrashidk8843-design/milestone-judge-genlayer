@@ -1,0 +1,10 @@
+{
+  "contract": "0xa04D48207918959df7448628fc27FBAa9aD7427A",
+  "deploy_tx": "0x98ea73e21c3fda2be20f708dc94b52f899d82c745e3f662d4fd1e414d59bc075",
+  "txs": {
+    "create_job": "0x172ce366bb91968fc6428e0ad2aed055d3d588bb14fba111fa296b8d9d97fe37",
+    "submit_delivery": "0x8fa39b38ea3062464e896c7783cc0a53a53494f26b307475c664573d2b0ecfdc",
+    "judge_delivery": "0xb11ebbcb0fd41f840e7c9ecb5333df08ce590d003bcf6b43a868be4fb4f4f4ab"
+  },
+  "job_record": "{\"id\": \"1\", \"title\": \"Landing page copy for a tea shop\", \"criteria\": \"Deliver: a headline under 10 words, a subheadline, three benefit bullets, and a call to action. Tone warm and simple. No medical claims.\", \"client\": \"0x9508379a6004c0e085b817480746FA052F6325b6\", \"worker\": \"0x9508379a6004c0e085b817480746FA052F6325b6\", \"proof\": \"Headline: 'Slow mornings start here.' Subheadline: 'Small-batch teas blended in our shop, shipped fresh every week.' Benefits: 1) Blended to order so flavour stays bright. 2) Plastic-free packaging. 3) Free samples in every box. Call to action: 'Order your first box today.' No medical claims made.\", \"status\": \"judged\", \"verdict\": \"PASS\", \"score\": \"100\", \"reasoning\": \"Headline under 10 words, subheadline, three benefit bullets, and call to action all delivered with no medical claims, fully matching every acceptance criteria point.\"}"
+}
